@@ -82,12 +82,12 @@ const Hero: React.FC = () => {
             </a>
             
             <a 
-              href="/resume.pdf" 
+              href="https://drive.google.com/file/d/1yFdhYiuw36mp4a74DI8gmVRKPHeeEvYf/view?usp=sharing" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="group px-8 py-3 bg-transparent border border-gray-600 text-white font-bold rounded-full hover:border-cyan-400 hover:text-cyan-400 transition-all flex items-center gap-2"
             >
-              <Download size={18} /> Download Resume
+              <Download size={18} /> Resume
             </a>
 
             <a href="#contact" className="group px-8 py-3 bg-transparent border border-gray-600 text-white font-bold rounded-full hover:border-purple-500 hover:text-purple-500 transition-all flex items-center gap-2">

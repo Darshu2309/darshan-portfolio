@@ -30,11 +30,11 @@ const Contact: React.FC = () => {
                     <Linkedin className="text-gray-400 group-hover:text-blue-400 transition-colors" size={32} />
                     <span className="text-gray-300 font-medium">LinkedIn</span>
                 </a>
-                <a href="mailto:your@email.com" className="p-6 bg-[#161B22] border border-white/5 rounded-2xl hover:border-red-500/50 hover:bg-[#161B22]/80 transition-all group flex flex-col items-center justify-center gap-3">
+                <a href="mailto:nsridarshan@gmail.com" className="p-6 bg-[#161B22] border border-white/5 rounded-2xl hover:border-red-500/50 hover:bg-[#161B22]/80 transition-all group flex flex-col items-center justify-center gap-3">
                     <Mail className="text-gray-400 group-hover:text-red-400 transition-colors" size={32} />
                     <span className="text-gray-300 font-medium">Email</span>
                 </a>
-                <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="p-6 bg-[#161B22] border border-white/5 rounded-2xl hover:border-green-500/50 hover:bg-[#161B22]/80 transition-all group flex flex-col items-center justify-center gap-3">
+                <a href="https://drive.google.com/file/d/1yFdhYiuw36mp4a74DI8gmVRKPHeeEvYf/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="p-6 bg-[#161B22] border border-white/5 rounded-2xl hover:border-green-500/50 hover:bg-[#161B22]/80 transition-all group flex flex-col items-center justify-center gap-3">
                     <FileText className="text-gray-400 group-hover:text-green-400 transition-colors" size={32} />
                     <span className="text-gray-300 font-medium">Resume</span>
                 </a>
